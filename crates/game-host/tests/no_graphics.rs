@@ -20,6 +20,17 @@ fn libraries(crate_name: &str) -> String {
 
 #[test]
 fn servers_contain_no_graphics() {
+    // A native build only fetches the host's crates. The offline trees below also
+    // need target-specific sources for every other platform in the lockfile.
+    let cargo = std::env::var_os("CARGO").unwrap_or("cargo".into());
+    let fetch =
+        Command::new(cargo).args(["fetch", "--locked"]).current_dir(env!("CARGO_MANIFEST_DIR")).output().unwrap();
+    assert!(
+        fetch.status.success(),
+        "fetching locked crates for all targets: {}",
+        String::from_utf8_lossy(&fetch.stderr)
+    );
+
     // Parts of names, so that relatives are found as well.
     let forbidden = [
         "wgpu",
