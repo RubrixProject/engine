@@ -34,6 +34,10 @@ Update this file in the same commit as the work it describes. Keep it to one pag
 
 ## In progress
 
+Windows Server 2025 returned a generic denial from the old child-process probe. The probe now starts a no-op copy of the same installed executable with inherited handles. The test still requires Windows error 367 inside and successful execution outside.
+
+The first hosted Windows check reproduced a missing WASI crate on a host-only cache. The server dependency test now prepares all locked targets before its offline graph assertions. A cold-cache replay and an offline repeat cover the fix.
+
 The first Windows developer preview includes pinned standalone builds and CI. The render CLI can record individual completion intervals for offscreen measurements. The owner reviewed the sensitive runtime paths. Run `python prepare.py --check` from a fresh clone.
 
 The owner accepted installed content loading, preparation and session changes on 24 December 2026. See `workspace/handbook/phases/phase-7.md`. The criteria, measurements and qualifications of multiplayer are in `workspace/handbook/phases/phase-4.md`.

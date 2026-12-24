@@ -18,6 +18,7 @@ fn main() {
     match args.peek().map(String::as_str) {
         Some("eat") => return eat(),
         Some("crash") => return crash(),
+        Some("child") => return,
         _ => {}
     }
     let (file, port) = (args.next().expect("file"), args.next().expect("port").parse().expect("number"));
@@ -65,11 +66,16 @@ fn crash() {
 }
 
 fn start() -> io::Result<()> {
-    let mut command =
-        if cfg!(windows) { Command::new(r"C:\Windows\System32\whoami.exe") } else { Command::new("true") };
+    // Exercise creation itself. The test binary is already accessible in both
+    // cases, and status() inherits the handles instead of opening capture pipes.
+    let mut command = Command::new(std::env::current_exe()?);
+    command.arg("child");
     #[cfg(windows)]
     std::os::windows::process::CommandExt::creation_flags(&mut command, 0x0800_0000); // no window
-    command.output().map(drop)
+    if !command.status()?.success() {
+        return Err(io::Error::other("the child started but did not exit successfully"));
+    }
+    Ok(())
 }
 
 /// Asks for whatever is on the clipboard, and does not look at it.

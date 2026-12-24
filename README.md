@@ -29,4 +29,6 @@ From an empty directory with Git, Python 3.11+, [rustup](https://rustup.rs) and 
 
 The helper fetches pinned source dependencies beside the clone and installs the pinned Rust 1.100.0 toolchain with the Wasm target. It refuses to overwrite an existing checkout. For subsequent changes run `cargo build --locked --workspace` and `cargo test --locked --workspace`. Use `--local NAME` to opt into a local dependency or follow the [integrated guide](https://github.com/RubrixProject/rubrix/blob/main/handbook/engineering/develop.md).
 
+The server dependency check inspects all supported targets. On its first run it fetches the locked crates for other platforms too. To prepare for offline work run `cargo fetch --locked` in the engine folder before disconnecting.
+
 Windows 11 x64 is the tested system. Game interface 0.4 and v0 formats may change. [Status and limitations](STATUS.md) · [Contributing](https://github.com/RubrixProject/.github/blob/main/CONTRIBUTING.md) · [Private security reports](https://github.com/RubrixProject/.github/blob/main/SECURITY.md) · [Licensing including AGPL-3.0-only](LICENSING.md)
