@@ -1,0 +1,119 @@
+# `resolver`, [workspace.package] and [workspace.lints] are the same in every repository (`dev deps` checks this).
+#
+# The Cargo.toml of a crate, in crates/<name>/, starts like this:
+#   [package]
+#   name = "<name>"
+#   version.workspace = true
+#   edition.workspace = true
+#   rust-version.workspace = true
+#   publish.workspace = true
+#   [lints]
+#   workspace = true
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+publish = false
+
+# Every dependency of this repository, once. Crates write `name.workspace = true`.
+# Versions of outside crates come from workspace/deps.toml. Crates of other repositories need path and version:
+#   some-crate = { path = "../contracts/crates/some-crate", version = "0.1.0" }
+[workspace.dependencies]
+product-icon = {path = "crates/product-icon", version = "0.1.0"}
+package-format = {path = "../contracts/crates/package-format", version = "0.1.0"}
+serde = { version = "=1.0.230", features = ["derive"] }
+postcard = {version = "=1.2.0", default-features = false, features = ["alloc"]}
+asset-cache = { path = "crates/asset-cache", version = "0.1.0" }
+level-format = { path = "../contracts/crates/level-format", version = "0.1.0" }
+transport = { path = "crates/transport", version = "0.1.0" }
+quinn = { version = "=0.11.12", default-features = false, features = ["runtime-tokio", "rustls-ring"] }
+tokio = { version = "=1.54.2", default-features = false, features = ["rt-multi-thread", "sync", "time", "net", "macros"] }
+rcgen = { version = "=0.14.12", default-features = false, features = ["ring"] }
+getrandom = "=0.4.4"
+network = { path = "../contracts/crates/network", version = "0.1.0" }
+replication = { path = "crates/replication", version = "0.1.0" }
+ab_glyph = { version = "=0.2.33", default-features = false, features = ["gvar-alloc", "std", "variable-fonts"] }
+arena = { path = "../sdk/samples/arena", version = "0.1.0" }
+playground = { path = "../sdk/samples/playground", version = "0.1.0" }
+assets = { path = "crates/assets", version = "0.1.0" }
+blake3 = { version = "=1.8.9", default-features = false }
+bytemuck = { version = "=1.25.2", features = ["aarch64_simd", "derive", "wasm_simd"] }
+cpal = { version = "=0.18.2", default-features = false }
+compress = { path = "crates/compress", version = "0.1.0" }
+egui = { version = "=0.38.1", default-features = false, features = ["bytemuck"] }
+game-host = { path = "crates/game-host", version = "0.1.0" }
+game-interface = { path = "../contracts/crates/game-interface", version = "0.1.0" }
+glam = { version = "=0.34.3", default-features = false, features = ["bytemuck", "f64", "i32", "libm", "std"] }
+gilrs = { version = "=0.11.2", default-features = false, features = ["wgi"] }
+gltf = { version = "=1.4.1", default-features = false, features = [
+  "extensions", "KHR_materials_emissive_strength", "KHR_texture_transform", "names",
+] }
+gpu = { path = "crates/gpu", version = "0.1.0" }
+headless = { path = "crates/headless", version = "0.1.0" }
+import = { path = "crates/import", version = "0.1.0" }
+intel_tex_2 = "=0.5.0"
+kira = { version = "=0.12.6", default-features = false }
+log = "=0.4.35"
+memchr = "=2.8.4"
+meshopt = "=0.7.0"
+physics = { path = "crates/physics", version = "0.1.0" }
+player = { path = "crates/player", version = "0.1.0" }
+png = "=0.18.1"
+rapier3d = { version = "=0.36.1", features = ["parallel"] }
+renderer = { path = "crates/renderer", version = "0.1.0" }
+runtime = { path = "crates/runtime", version = "0.1.0" }
+rustc-demangle = "=0.1.28"
+sandbox = { path = "crates/sandbox", version = "0.1.0" }
+scenery = { path = "crates/scenery", version = "0.1.0" }
+scenes = { path = "crates/scenes", version = "0.1.0" }
+sdk = { path = "../sdk/crates/sdk", version = "0.1.0" }
+seat = { path = "crates/seat", version = "0.1.0" }
+serde_json = "=1.0.157"
+sound = { path = "crates/sound", version = "0.1.0" }
+stage = { path = "crates/stage", version = "0.1.0" }
+supervisor = { path = "crates/supervisor", version = "0.1.0" }
+test-games = { path = "crates/test-games", version = "0.1.0" }
+tracing = { version = "=0.1.45", default-features = false }
+wasmtime = { version = "=48.0.12", default-features = false, features = [
+  "addr2line", "backtrace", "cranelift", "parallel-compilation", "runtime", "std",
+] }
+wat = "=1.264.0"
+wgpu = { version = "=31.0.1", default-features = false, features = ["dx12", "std", "vulkan", "wgsl"] }
+window = { path = "crates/window", version = "0.1.0" }
+windows = { version = "=0.62.2", default-features = false, features = [
+  "Win32_Graphics_Direct3D", "Win32_Graphics_Direct3D_Fxc", "Win32_Graphics_Direct3D12", "Win32_Graphics_Dxgi",
+  "Win32_Graphics_Dxgi_Common",
+] }
+windows-sys = { version = "=0.61.2", features = [
+  "Win32_Security_Authorization", "Win32_Security_Isolation", "Win32_Storage_FileSystem", "Win32_System_Console",
+  "Win32_System_DataExchange", "Win32_System_JobObjects", "Win32_System_Memory", "Win32_System_Pipes",
+  "Win32_System_Power", "Win32_System_ProcessStatus", "Win32_System_Registry", "Win32_System_SystemInformation",
+  "Win32_System_Threading",
+] }
+words = { path = "crates/words", version = "0.1.0" }
+winit = { version = "=0.30.13", default-features = false, features = ["rwh_06"] }
+zune-jpeg = { version = "=0.5.15", default-features = false, features = ["std"] }
+
+[workspace.lints.rust]
+unsafe_code = "deny"
+unsafe_op_in_unsafe_fn = "deny"
+
+[workspace.lints.clippy]
+undocumented_unsafe_blocks = "warn"
+unwrap_used = "warn"
+dbg_macro = "warn"
+todo = "warn"
+
+# Our own code instead of two crates that others ask for. rstar brings known vulnerabilities, and Rapier never calls it.
+# triple_buffer has a licence (MPL-2.0) that the policy in workspace/deps.toml does not allow. Only kira uses it.
+[patch.crates-io]
+rstar = { path = "crates/rstar" }
+triple_buffer = { path = "crates/triple-buffer" }
+
+# Draws letters pixel by pixel. Without optimisation, the first line of a game would stop it for a tenth of a second.
+[profile.dev.package.words]
+opt-level = 2

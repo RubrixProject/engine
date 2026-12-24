@@ -1,0 +1,12 @@
+[package]
+name = "rstar"
+description = "Nothing. Stands in for the crate of this name that Rapier's geometry asks for and does not use"
+# The version that parry3d wants. See [patch.crates-io] in the root manifest.
+version = "0.13.1"
+edition.workspace = true
+rust-version.workspace = true
+license = "AGPL-3.0-only"
+publish.workspace = true
+
+[lints]
+workspace = true

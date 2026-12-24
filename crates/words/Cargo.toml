@@ -1,0 +1,16 @@
+[package]
+name = "words"
+description = "Lines of text on top of a picture, with one font"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "AGPL-3.0-only AND OFL-1.1"
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+ab_glyph.workspace = true
+assets.workspace = true
+renderer.workspace = true

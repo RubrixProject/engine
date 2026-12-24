@@ -1,0 +1,17 @@
+[package]
+name = "sound"
+description = "Sounds of a game: made by code, mixed by where they are, and sent to a device if there is one"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "AGPL-3.0-only"
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+cpal.workspace = true
+game-interface.workspace = true
+glam.workspace = true
+kira.workspace = true

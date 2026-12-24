@@ -1,0 +1,17 @@
+[package]
+name = "renderer"
+description = "Draws a scene that lives on the graphics card. Knows neither games nor files nor windows"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "AGPL-3.0-only"
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+assets.workspace = true
+bytemuck.workspace = true
+glam.workspace = true
+gpu.workspace = true

@@ -1,0 +1,1320 @@
+{
+  "computer": {
+    "memory_mb": 17010,
+    "on_battery": false,
+    "processor": "12th Gen Intel(R) Core(TM) i5-12400F",
+    "system": "Windows 11 26H2 build 26300.10251",
+    "threads": 12
+  },
+  "format": 1,
+  "installed": [
+    {
+      "driver": "32.0.32029.2010",
+      "name": "AMD Radeon RX 7600",
+      "own_memory_mb": 8548
+    }
+  ],
+  "interfaces": {
+    "dx12": [
+      {
+        "driver": "32.0.32029.2010",
+        "kind": "own memory",
+        "name": "AMD Radeon RX 7600"
+      }
+    ],
+    "vulkan": [
+      {
+        "driver": "AMD proprietary driver 26.11.2 (LLPC)",
+        "kind": "own memory",
+        "name": "AMD Radeon RX 7600"
+      }
+    ]
+  },
+  "measured": [
+    {
+      "backend": "dx12",
+      "card": "AMD Radeon RX 7600",
+      "objects": 500,
+      "pixels": [
+        320,
+        180
+      ],
+      "result": {
+        "card": "AMD Radeon RX 7600",
+        "driver": "32.0.32029.2010",
+        "fast": {
+          "cpu_ms": {
+            "median": 0.1423,
+            "p99": 0.4269
+          },
+          "each_second": 4781.9,
+          "frames": 2394,
+          "gpu_ms": {
+            "median": 0.1417,
+            "p99": 0.2359
+          },
+          "passes_ms": {
+            "cull": {
+              "median": 0.013,
+              "p99": 0.0221
+            },
+            "shadow": {
+              "median": 0.0945,
+              "p99": 0.159
+            },
+            "surface": {
+              "median": 0.0176,
+              "p99": 0.029
+            },
+            "tone": {
+              "median": 0.0043,
+              "p99": 0.0069
+            }
+          }
+        },
+        "layers": 1.0205078125,
+        "memory_mb": {
+          "on_card": 44.8,
+          "private": 118.8,
+          "shared": 12.7
+        },
+        "objects": {
+          "all": 500,
+          "drawn": 92,
+          "levels": [
+            4,
+            0,
+            0,
+            0,
+            0,
+            88,
+            0
+          ],
+          "too_much": 0,
+          "too_small": 89
+        },
+        "optimised": true,
+        "picture": {
+          "average": 0.0214,
+          "differs": 0.0,
+          "right": true
+        },
+        "restricted": false,
+        "shadows": [
+          {
+            "drawn": 1,
+            "layers": 1.0,
+            "too_much": 0,
+            "triangles": 12
+          },
+          {
+            "drawn": 11,
+            "layers": 1.0,
+            "too_much": 0,
+            "triangles": 1556
+          },
+          {
+            "drawn": 120,
+            "layers": 1.0205078125,
+            "too_much": 0,
+            "triangles": 5468
+          }
+        ],
+        "start_ms": {
+          "first_picture": 342.0525,
+          "renderer": 331.1168,
+          "scene_built": 331.3158,
+          "scene_loaded": 333.9128
+        },
+        "steady": {
+          "cpu_ms": {
+            "median": 0.5125,
+            "p99": 1.3504
+          },
+          "each_second": 59.0,
+          "frames": 30,
+          "gpu_ms": {
+            "median": 0.2369,
+            "p99": 0.245
+          },
+          "passes_ms": {
+            "cull": {
+              "median": 0.0222,
+              "p99": 0.0225
+            },
+            "shadow": {
+              "median": 0.1611,
+              "p99": 0.1688
+            },
+            "surface": {
+              "median": 0.0282,
+              "p99": 0.0295
+            },
+            "tone": {
+              "median": 0.0069,
+              "p99": 0.007
+            }
+          }
+        },
+        "triangles": 1972
+      },
+      "scene": "town"
+    },
+    {
+      "backend": "vulkan",
+      "card": "AMD Radeon RX 7600",
+      "objects": 500,
+      "pixels": [
+        320,
+        180
+      ],
+      "result": {
+        "card": "AMD Radeon RX 7600",
+        "driver": "AMD proprietary driver 26.11.2 (LLPC)",
+        "fast": {
+          "cpu_ms": {
+            "median": 0.0943,
+            "p99": 0.3444
+          },
+          "each_second": 3753.7,
+          "frames": 1879,
+          "gpu_ms": {
+            "median": 0.1673,
+            "p99": 0.446
+          },
+          "passes_ms": {
+            "cull": {
+              "median": 0.0124,
+              "p99": 0.0345
+            },
+            "shadow": {
+              "median": 0.1059,
+              "p99": 0.2765
+            },
+            "surface": {
+              "median": 0.0187,
+              "p99": 0.0486
+            },
+            "tone": {
+              "median": 0.0054,
+              "p99": 0.0141
+            }
+          }
+        },
+        "layers": 1.0205078125,
+        "memory_mb": {
+          "on_card": 48.8,
+          "private": 127.2,
+          "shared": 11.2
+        },
+        "objects": {
+          "all": 500,
+          "drawn": 92,
+          "levels": [
+            4,
+            0,
+            0,
+            0,
+            0,
+            88,
+            0
+          ],
+          "too_much": 0,
+          "too_small": 89
+        },
+        "optimised": true,
+        "picture": {
+          "average": 0.0214,
+          "differs": 0.0,
+          "right": true
+        },
+        "restricted": false,
+        "shadows": [
+          {
+            "drawn": 1,
+            "layers": 1.0,
+            "too_much": 0,
+            "triangles": 12
+          },
+          {
+            "drawn": 11,
+            "layers": 1.0,
+            "too_much": 0,
+            "triangles": 1556
+          },
+          {
+            "drawn": 120,
+            "layers": 1.0205078125,
+            "too_much": 0,
+            "triangles": 5468
+          }
+        ],
+        "start_ms": {
+          "first_picture": 445.7449,
+          "renderer": 440.5727,
+          "scene_built": 440.8108,
+          "scene_loaded": 443.7135
+        },
+        "steady": {
+          "cpu_ms": {
+            "median": 0.5715,
+            "p99": 1.3728
+          },
+          "each_second": 58.9,
+          "frames": 30,
+          "gpu_ms": {
+            "median": 0.2473,
+            "p99": 0.2545
+          },
+          "passes_ms": {
+            "cull": {
+              "median": 0.0192,
+              "p99": 0.0194
+            },
+            "shadow": {
+              "median": 0.1578,
+              "p99": 0.1645
+            },
+            "surface": {
+              "median": 0.0271,
+              "p99": 0.0287
+            },
+            "tone": {
+              "median": 0.008,
+              "p99": 0.0081
+            }
+          }
+        },
+        "triangles": 1972
+      },
+      "scene": "town"
+    },
+    {
+      "backend": "dx12",
+      "card": "AMD Radeon RX 7600",
+      "objects": 10000,
+      "pixels": [
+        1600,
+        900
+      ],
+      "result": {
+        "card": "AMD Radeon RX 7600",
+        "driver": "32.0.32029.2010",
+        "fast": {
+          "cpu_ms": {
+            "median": 0.1991,
+            "p99": 0.5357
+          },
+          "each_second": 694.9,
+          "frames": 2087,
+          "gpu_ms": {
+            "median": 1.3688,
+            "p99": 2.2995
+          },
+          "passes_ms": {
+            "cull": {
+              "median": 0.0156,
+              "p99": 0.0252
+            },
+            "shadow": {
+              "median": 0.5248,
+              "p99": 0.8308
+            },
+            "surface": {
+              "median": 0.7798,
+              "p99": 1.3476
+            },
+            "tone": {
+              "median": 0.034,
+              "p99": 0.0517
+            }
+          }
+        },
+        "layers": 21.4482421875,
+        "memory_mb": {
+          "on_card": 106.5,
+          "private": 190.9,
+          "shared": 13.9
+        },
+        "objects": {
+          "all": 10000,
+          "drawn": 4064,
+          "levels": [
+            2306,
+            765,
+            722,
+            75,
+            52,
+            20,
+            124
+          ],
+          "too_much": 0,
+          "too_small": 0
+        },
+        "optimised": true,
+        "picture": {
+          "average": 0.123,
+          "differs": 0.0,
+          "right": true
+        },
+        "restricted": false,
+        "shadows": [
+          {
+            "drawn": 33,
+            "layers": 6.490234375,
+            "too_much": 0,
+            "triangles": 24944
+          },
+          {
+            "drawn": 1202,
+            "layers": 8.2802734375,
+            "too_much": 0,
+            "triangles": 161314
+          },
+          {
+            "drawn": 7461,
+            "layers": 10.443359375,
+            "too_much": 0,
+            "triangles": 345590
+          }
+        ],
+        "start_ms": {
+          "first_picture": 483.6172,
+          "renderer": 460.2793,
+          "scene_built": 460.5522,
+          "scene_loaded": 473.5131
+        },
+        "steady": {
+          "cpu_ms": {
+            "median": 0.8663,
+            "p99": 1.8009
+          },
+          "each_second": 58.9,
+          "frames": 177,
+          "gpu_ms": {
+            "median": 2.5324,
+            "p99": 2.6743
+          },
+          "passes_ms": {
+            "cull": {
+              "median": 0.0286,
+              "p99": 0.0306
+            },
+            "shadow": {
+              "median": 0.9668,
+              "p99": 1.0054
+            },
+            "surface": {
+              "median": 1.4507,
+              "p99": 1.4919
+            },
+            "tone": {
+              "median": 0.0577,
+              "p99": 0.0647
+            }
+          }
+        },
+        "triangles": 261820
+      },
+      "scene": "valley"
+    },
+    {
+      "backend": "vulkan",
+      "card": "AMD Radeon RX 7600",
+      "objects": 10000,
+      "pixels": [
+        1600,
+        900
+      ],
+      "result": {
+        "card": "AMD Radeon RX 7600",
+        "driver": "AMD proprietary driver 26.11.2 (LLPC)",
+        "fast": {
+          "cpu_ms": {
+            "median": 0.168,
+            "p99": 0.4446
+          },
+          "each_second": 702.9,
+          "frames": 2111,
+          "gpu_ms": {
+            "median": 1.2224,
+            "p99": 2.1012
+          },
+          "passes_ms": {
+            "cull": {
+              "median": 0.0132,
+              "p99": 0.0217
+            },
+            "shadow": {
+              "median": 0.4854,
+              "p99": 0.8048
+            },
+            "surface": {
+              "median": 0.6498,
+              "p99": 1.1623
+            },
+            "tone": {
+              "median": 0.0428,
+              "p99": 0.0638
+            }
+          }
+        },
+        "layers": 21.4482421875,
+        "memory_mb": {
+          "on_card": 119.8,
+          "private": 168.2,
+          "shared": 13.4
+        },
+        "objects": {
+          "all": 10000,
+          "drawn": 4064,
+          "levels": [
+            2306,
+            765,
+            722,
+            75,
+            52,
+            20,
+            124
+          ],
+          "too_much": 0,
+          "too_small": 0
+        },
+        "optimised": true,
+        "picture": {
+          "average": 0.1416,
+          "differs": 0.0,
+          "right": true
+        },
+        "restricted": false,
+        "shadows": [
+          {
+            "drawn": 33,
+            "layers": 6.490234375,
+            "too_much": 0,
+            "triangles": 24944
+          },
+          {
+            "drawn": 1202,
+            "layers": 8.2802734375,
+            "too_much": 0,
+            "triangles": 161314
+          },
+          {
+            "drawn": 7461,
+            "layers": 10.443359375,
+            "too_much": 0,
+            "triangles": 345590
+          }
+        ],
+        "start_ms": {
+          "first_picture": 353.9521,
+          "renderer": 96.4715,
+          "scene_built": 332.0941,
+          "scene_loaded": 343.9991
+        },
+        "steady": {
+          "cpu_ms": {
+            "median": 0.7971,
+            "p99": 1.9366
+          },
+          "each_second": 58.9,
+          "frames": 177,
+          "gpu_ms": {
+            "median": 2.3023,
+            "p99": 2.4132
+          },
+          "passes_ms": {
+            "cull": {
+              "median": 0.0246,
+              "p99": 0.0262
+            },
+            "shadow": {
+              "median": 0.9129,
+              "p99": 0.9498
+            },
+            "surface": {
+              "median": 1.2337,
+              "p99": 1.2735
+            },
+            "tone": {
+              "median": 0.0738,
+              "p99": 0.0836
+            }
+          }
+        },
+        "triangles": 261820
+      },
+      "scene": "valley"
+    },
+    {
+      "backend": "dx12",
+      "card": "AMD Radeon RX 7600",
+      "objects": 100000,
+      "pixels": [
+        1920,
+        1080
+      ],
+      "result": {
+        "card": "AMD Radeon RX 7600",
+        "driver": "32.0.32029.2010",
+        "fast": {
+          "cpu_ms": {
+            "median": 0.295,
+            "p99": 0.7164
+          },
+          "each_second": 424.4,
+          "frames": 1276,
+          "gpu_ms": {
+            "median": 2.2494,
+            "p99": 3.661
+          },
+          "passes_ms": {
+            "cull": {
+              "median": 0.0292,
+              "p99": 0.0414
+            },
+            "shadow": {
+              "median": 0.6444,
+              "p99": 1.1087
+            },
+            "surface": {
+              "median": 1.4981,
+              "p99": 2.4271
+            },
+            "tone": {
+              "median": 0.0565,
+              "p99": 0.0722
+            }
+          }
+        },
+        "layers": 24.4580078125,
+        "memory_mb": {
+          "on_card": 138.5,
+          "private": 239.1,
+          "shared": 13.9
+        },
+        "objects": {
+          "all": 100000,
+          "drawn": 27329,
+          "levels": [
+            15654,
+            930,
+            7783,
+            1954,
+            879,
+            9,
+            120
+          ],
+          "too_much": 0,
+          "too_small": 182
+        },
+        "optimised": true,
+        "picture": {
+          "average": 0.126,
+          "differs": 0.0,
+          "right": true
+        },
+        "restricted": false,
+        "shadows": [
+          {
+            "drawn": 33,
+            "layers": 6.490234375,
+            "too_much": 0,
+            "triangles": 24944
+          },
+          {
+            "drawn": 1202,
+            "layers": 8.2802734375,
+            "too_much": 0,
+            "triangles": 161314
+          },
+          {
+            "drawn": 13239,
+            "layers": 4.4755859375,
+            "too_much": 0,
+            "triangles": 655374
+          }
+        ],
+        "start_ms": {
+          "first_picture": 505.2282,
+          "renderer": 459.4506,
+          "scene_built": 459.6525,
+          "scene_loaded": 490.5985
+        },
+        "steady": {
+          "cpu_ms": {
+            "median": 0.9621,
+            "p99": 2.3696
+          },
+          "each_second": 58.9,
+          "frames": 177,
+          "gpu_ms": {
+            "median": 4.0927,
+            "p99": 4.3823
+          },
+          "passes_ms": {
+            "cull": {
+              "median": 0.0484,
+              "p99": 0.0581
+            },
+            "shadow": {
+              "median": 1.1882,
+              "p99": 1.4588
+            },
+            "surface": {
+              "median": 2.6934,
+              "p99": 2.8757
+            },
+            "tone": {
+              "median": 0.0862,
+              "p99": 0.1083
+            }
+          }
+        },
+        "triangles": 1325416
+      },
+      "scene": "valley"
+    },
+    {
+      "backend": "vulkan",
+      "card": "AMD Radeon RX 7600",
+      "objects": 100000,
+      "pixels": [
+        1920,
+        1080
+      ],
+      "result": {
+        "card": "AMD Radeon RX 7600",
+        "driver": "AMD proprietary driver 26.11.2 (LLPC)",
+        "fast": {
+          "cpu_ms": {
+            "median": 0.2353,
+            "p99": 0.6669
+          },
+          "each_second": 438.3,
+          "frames": 1317,
+          "gpu_ms": {
+            "median": 2.0412,
+            "p99": 3.3714
+          },
+          "passes_ms": {
+            "cull": {
+              "median": 0.0257,
+              "p99": 0.0362
+            },
+            "shadow": {
+              "median": 0.6103,
+              "p99": 1.0713
+            },
+            "surface": {
+              "median": 1.3024,
+              "p99": 2.1172
+            },
+            "tone": {
+              "median": 0.0688,
+              "p99": 0.0935
+            }
+          }
+        },
+        "layers": 24.4580078125,
+        "memory_mb": {
+          "on_card": 147.2,
+          "private": 196.4,
+          "shared": 13.4
+        },
+        "objects": {
+          "all": 100000,
+          "drawn": 27329,
+          "levels": [
+            15654,
+            930,
+            7783,
+            1954,
+            879,
+            9,
+            120
+          ],
+          "too_much": 0,
+          "too_small": 182
+        },
+        "optimised": true,
+        "picture": {
+          "average": 0.1417,
+          "differs": 0.0,
+          "right": true
+        },
+        "restricted": false,
+        "shadows": [
+          {
+            "drawn": 33,
+            "layers": 6.490234375,
+            "too_much": 0,
+            "triangles": 24944
+          },
+          {
+            "drawn": 1202,
+            "layers": 8.2802734375,
+            "too_much": 0,
+            "triangles": 161314
+          },
+          {
+            "drawn": 13239,
+            "layers": 4.4755859375,
+            "too_much": 0,
+            "triangles": 655374
+          }
+        ],
+        "start_ms": {
+          "first_picture": 387.3075,
+          "renderer": 89.5711,
+          "scene_built": 343.4397,
+          "scene_loaded": 373.6254
+        },
+        "steady": {
+          "cpu_ms": {
+            "median": 0.8982,
+            "p99": 1.8118
+          },
+          "each_second": 58.9,
+          "frames": 177,
+          "gpu_ms": {
+            "median": 3.73,
+            "p99": 4.0614
+          },
+          "passes_ms": {
+            "cull": {
+              "median": 0.0414,
+              "p99": 0.052
+            },
+            "shadow": {
+              "median": 1.1331,
+              "p99": 1.4556
+            },
+            "surface": {
+              "median": 2.3528,
+              "p99": 2.5273
+            },
+            "tone": {
+              "median": 0.1105,
+              "p99": 0.1335
+            }
+          }
+        },
+        "triangles": 1325416
+      },
+      "scene": "valley"
+    },
+    {
+      "backend": "dx12",
+      "card": "AMD Radeon RX 7600",
+      "objects": 1000000,
+      "pixels": [
+        1920,
+        1080
+      ],
+      "result": {
+        "card": "AMD Radeon RX 7600",
+        "driver": "32.0.32029.2010",
+        "fast": {
+          "cpu_ms": {
+            "median": 0.3642,
+            "p99": 0.9128
+          },
+          "each_second": 325.1,
+          "frames": 978,
+          "gpu_ms": {
+            "median": 2.9538,
+            "p99": 4.7169
+          },
+          "passes_ms": {
+            "cull": {
+              "median": 0.0872,
+              "p99": 0.109
+            },
+            "shadow": {
+              "median": 0.6496,
+              "p99": 1.1266
+            },
+            "surface": {
+              "median": 2.1333,
+              "p99": 3.3784
+            },
+            "tone": {
+              "median": 0.0622,
+              "p99": 0.0751
+            }
+          }
+        },
+        "layers": 25.4990234375,
+        "memory_mb": {
+          "on_card": 202.2,
+          "private": 321.8,
+          "shared": 13.9
+        },
+        "objects": {
+          "all": 1000000,
+          "drawn": 125582,
+          "levels": [
+            40121,
+            930,
+            43661,
+            34944,
+            5797,
+            9,
+            120
+          ],
+          "too_much": 0,
+          "too_small": 110501
+        },
+        "optimised": true,
+        "picture": {
+          "average": 0.1267,
+          "differs": 0.0,
+          "right": true
+        },
+        "restricted": false,
+        "shadows": [
+          {
+            "drawn": 33,
+            "layers": 6.490234375,
+            "too_much": 0,
+            "triangles": 24944
+          },
+          {
+            "drawn": 1202,
+            "layers": 8.2802734375,
+            "too_much": 0,
+            "triangles": 161314
+          },
+          {
+            "drawn": 13239,
+            "layers": 4.4755859375,
+            "too_much": 0,
+            "triangles": 655374
+          }
+        ],
+        "start_ms": {
+          "first_picture": 707.2552,
+          "renderer": 444.9687,
+          "scene_built": 518.4305,
+          "scene_loaded": 692.5113
+        },
+        "steady": {
+          "cpu_ms": {
+            "median": 0.785,
+            "p99": 1.9437
+          },
+          "each_second": 58.9,
+          "frames": 177,
+          "gpu_ms": {
+            "median": 5.2486,
+            "p99": 5.6948
+          },
+          "passes_ms": {
+            "cull": {
+              "median": 0.1308,
+              "p99": 0.1822
+            },
+            "shadow": {
+              "median": 1.1879,
+              "p99": 1.4525
+            },
+            "surface": {
+              "median": 3.7834,
+              "p99": 4.0623
+            },
+            "tone": {
+              "median": 0.0887,
+              "p99": 0.1201
+            }
+          }
+        },
+        "triangles": 3874190
+      },
+      "scene": "valley"
+    },
+    {
+      "backend": "vulkan",
+      "card": "AMD Radeon RX 7600",
+      "objects": 1000000,
+      "pixels": [
+        1920,
+        1080
+      ],
+      "result": {
+        "card": "AMD Radeon RX 7600",
+        "driver": "AMD proprietary driver 26.11.2 (LLPC)",
+        "fast": {
+          "cpu_ms": {
+            "median": 0.3252,
+            "p99": 0.7959
+          },
+          "each_second": 331.0,
+          "frames": 995,
+          "gpu_ms": {
+            "median": 2.7536,
+            "p99": 4.4758
+          },
+          "passes_ms": {
+            "cull": {
+              "median": 0.0792,
+              "p99": 0.0978
+            },
+            "shadow": {
+              "median": 0.6158,
+              "p99": 1.1048
+            },
+            "surface": {
+              "median": 1.9478,
+              "p99": 3.1117
+            },
+            "tone": {
+              "median": 0.0735,
+              "p99": 0.0976
+            }
+          }
+        },
+        "layers": 25.4990234375,
+        "memory_mb": {
+          "on_card": 206.7,
+          "private": 267.9,
+          "shared": 13.4
+        },
+        "objects": {
+          "all": 1000000,
+          "drawn": 125582,
+          "levels": [
+            40121,
+            930,
+            43661,
+            34944,
+            5797,
+            9,
+            120
+          ],
+          "too_much": 0,
+          "too_small": 110501
+        },
+        "optimised": true,
+        "picture": {
+          "average": 0.1429,
+          "differs": 0.0,
+          "right": true
+        },
+        "restricted": false,
+        "shadows": [
+          {
+            "drawn": 33,
+            "layers": 6.490234375,
+            "too_much": 0,
+            "triangles": 24944
+          },
+          {
+            "drawn": 1202,
+            "layers": 8.2802734375,
+            "too_much": 0,
+            "triangles": 161314
+          },
+          {
+            "drawn": 13239,
+            "layers": 4.4755859375,
+            "too_much": 0,
+            "triangles": 655374
+          }
+        ],
+        "start_ms": {
+          "first_picture": 651.7249,
+          "renderer": 89.4534,
+          "scene_built": 463.5259,
+          "scene_loaded": 637.2456
+        },
+        "steady": {
+          "cpu_ms": {
+            "median": 0.7228,
+            "p99": 1.7072
+          },
+          "each_second": 58.8,
+          "frames": 177,
+          "gpu_ms": {
+            "median": 4.895,
+            "p99": 5.3489
+          },
+          "passes_ms": {
+            "cull": {
+              "median": 0.1184,
+              "p99": 0.1634
+            },
+            "shadow": {
+              "median": 1.1303,
+              "p99": 1.2775
+            },
+            "surface": {
+              "median": 3.438,
+              "p99": 3.7259
+            },
+            "tone": {
+              "median": 0.1129,
+              "p99": 0.1441
+            }
+          }
+        },
+        "triangles": 3874190
+      },
+      "scene": "valley"
+    }
+  ],
+  "program": "710ac9466e6bbb59",
+  "sandbox": [
+    {
+      "backend": "dx12",
+      "card": "AMD Radeon RX 7600",
+      "result": {
+        "card": "AMD Radeon RX 7600",
+        "driver": "32.0.32029.2010",
+        "fast": {
+          "cpu_ms": {
+            "median": 0.1197,
+            "p99": 0.3123
+          },
+          "each_second": 5589.7,
+          "frames": 5594,
+          "gpu_ms": {
+            "median": 0.125,
+            "p99": 0.2286
+          },
+          "passes_ms": {
+            "cull": {
+              "median": 0.011,
+              "p99": 0.0217
+            },
+            "shadow": {
+              "median": 0.0834,
+              "p99": 0.1549
+            },
+            "surface": {
+              "median": 0.0157,
+              "p99": 0.0279
+            },
+            "tone": {
+              "median": 0.0037,
+              "p99": 0.0068
+            }
+          }
+        },
+        "layers": 1.0205078125,
+        "memory_mb": {
+          "on_card": 44.8,
+          "private": 146.5,
+          "shared": 12.7
+        },
+        "objects": {
+          "all": 500,
+          "drawn": 92,
+          "levels": [
+            4,
+            0,
+            0,
+            0,
+            0,
+            88,
+            0
+          ],
+          "too_much": 0,
+          "too_small": 89
+        },
+        "optimised": true,
+        "picture": {
+          "average": 0.0214,
+          "differs": 0.0,
+          "right": true
+        },
+        "restricted": true,
+        "shadows": [
+          {
+            "drawn": 1,
+            "layers": 1.0,
+            "too_much": 0,
+            "triangles": 12
+          },
+          {
+            "drawn": 11,
+            "layers": 1.0,
+            "too_much": 0,
+            "triangles": 1556
+          },
+          {
+            "drawn": 120,
+            "layers": 1.0205078125,
+            "too_much": 0,
+            "triangles": 5468
+          }
+        ],
+        "start_ms": {
+          "first_picture": 536.182,
+          "renderer": 529.8026,
+          "scene_built": 530.0338,
+          "scene_loaded": 532.8098
+        },
+        "steady": {
+          "cpu_ms": {
+            "median": 0.8579,
+            "p99": 1.4114
+          },
+          "each_second": 58.8,
+          "frames": 59,
+          "gpu_ms": {
+            "median": 0.2408,
+            "p99": 0.2454
+          },
+          "passes_ms": {
+            "cull": {
+              "median": 0.0223,
+              "p99": 0.0225
+            },
+            "shadow": {
+              "median": 0.1638,
+              "p99": 0.1693
+            },
+            "surface": {
+              "median": 0.0285,
+              "p99": 0.0298
+            },
+            "tone": {
+              "median": 0.0069,
+              "p99": 0.0071
+            }
+          }
+        },
+        "triangles": 1972
+      },
+      "works": true
+    },
+    {
+      "backend": "vulkan",
+      "card": "AMD Radeon RX 7600",
+      "result": {
+        "card": "AMD Radeon RX 7600",
+        "driver": "AMD proprietary driver 26.11.2 (LLPC)",
+        "fast": {
+          "cpu_ms": {
+            "median": 0.1002,
+            "p99": 0.3955
+          },
+          "each_second": 4124.1,
+          "frames": 4127,
+          "gpu_ms": {
+            "median": 0.1422,
+            "p99": 0.2436
+          },
+          "passes_ms": {
+            "cull": {
+              "median": 0.0099,
+              "p99": 0.019
+            },
+            "shadow": {
+              "median": 0.0898,
+              "p99": 0.1542
+            },
+            "surface": {
+              "median": 0.016,
+              "p99": 0.0278
+            },
+            "tone": {
+              "median": 0.0044,
+              "p99": 0.008
+            }
+          }
+        },
+        "layers": 1.0205078125,
+        "memory_mb": {
+          "on_card": 48.8,
+          "private": 127.9,
+          "shared": 11.2
+        },
+        "objects": {
+          "all": 500,
+          "drawn": 92,
+          "levels": [
+            4,
+            0,
+            0,
+            0,
+            0,
+            88,
+            0
+          ],
+          "too_much": 0,
+          "too_small": 89
+        },
+        "optimised": true,
+        "picture": {
+          "average": 0.0214,
+          "differs": 0.0,
+          "right": true
+        },
+        "restricted": true,
+        "shadows": [
+          {
+            "drawn": 1,
+            "layers": 1.0,
+            "too_much": 0,
+            "triangles": 12
+          },
+          {
+            "drawn": 11,
+            "layers": 1.0,
+            "too_much": 0,
+            "triangles": 1556
+          },
+          {
+            "drawn": 120,
+            "layers": 1.0205078125,
+            "too_much": 0,
+            "triangles": 5468
+          }
+        ],
+        "start_ms": {
+          "first_picture": 446.0035,
+          "renderer": 441.7034,
+          "scene_built": 441.994,
+          "scene_loaded": 444.5462
+        },
+        "steady": {
+          "cpu_ms": {
+            "median": 0.673,
+            "p99": 1.3582
+          },
+          "each_second": 58.8,
+          "frames": 59,
+          "gpu_ms": {
+            "median": 0.2492,
+            "p99": 0.2566
+          },
+          "passes_ms": {
+            "cull": {
+              "median": 0.0192,
+              "p99": 0.0195
+            },
+            "shadow": {
+              "median": 0.1593,
+              "p99": 0.1654
+            },
+            "surface": {
+              "median": 0.0276,
+              "p99": 0.03
+            },
+            "tone": {
+              "median": 0.008,
+              "p99": 0.0082
+            }
+          }
+        },
+        "triangles": 1972
+      },
+      "works": true
+    }
+  ],
+  "seconds": 48,
+  "source": "60961b228a6d"
+}

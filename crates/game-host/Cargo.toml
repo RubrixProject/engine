@@ -1,0 +1,25 @@
+[package]
+name = "game-host"
+description = "Compiles or runs one game inside the sandbox: a library, and the program for servers"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "AGPL-3.0-only"
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+glam.workspace = true
+level-format.workspace = true
+replication.workspace = true
+physics.workspace = true
+runtime.workspace = true
+scenery.workspace = true
+supervisor.workspace = true
+
+[dev-dependencies]
+seat.workspace = true
+blake3.workspace = true
+test-games.workspace = true

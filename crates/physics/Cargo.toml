@@ -1,0 +1,23 @@
+[package]
+name = "physics"
+description = "Bodies of a game: they fall, collide, walk, and answer questions"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "AGPL-3.0-only"
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+bytemuck.workspace = true
+game-interface.workspace = true
+glam.workspace = true
+rapier3d.workspace = true
+runtime.workspace = true
+scenery.workspace = true
+
+[dev-dependencies]
+headless.workspace = true
+sdk.workspace = true

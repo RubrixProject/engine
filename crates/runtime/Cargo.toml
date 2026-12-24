@@ -1,0 +1,30 @@
+[package]
+name = "runtime"
+description = "Runs one game module: checks, compiles, ticks, saves and restores it"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "AGPL-3.0-only"
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+blake3.workspace = true
+bytemuck.workspace = true
+game-interface.workspace = true
+rustc-demangle.workspace = true
+wasmtime.workspace = true
+
+# Not used by our code. Wasmtime uses it too, and Cargo compiles Wasmtime again for every combination of
+# features. The list is not complete, so a crate that is built alone still causes that. The remedy is to build
+# with `--workspace`: workspace/handbook/engineering/build-and-storage.md, "Keep it small".
+memchr.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+windows-sys.workspace = true
+
+[dev-dependencies]
+test-games.workspace = true
+wat.workspace = true

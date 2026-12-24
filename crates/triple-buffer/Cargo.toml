@@ -1,0 +1,12 @@
+[package]
+name = "triple_buffer"
+description = "Hands the newest value from one thread to another. Stands in for the crate of this name that kira asks for"
+# The version that kira wants. See [patch.crates-io] in the root manifest.
+version = "9.0.1"
+edition.workspace = true
+rust-version.workspace = true
+license = "AGPL-3.0-only"
+publish.workspace = true
+
+[lints]
+workspace = true

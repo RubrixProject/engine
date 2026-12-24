@@ -1,0 +1,19 @@
+[package]
+name = "transport"
+description = "One encrypted endpoint serving several games"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "AGPL-3.0-only"
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+network.workspace = true
+blake3.workspace = true
+tokio.workspace = true
+quinn.workspace = true
+rcgen.workspace = true
+getrandom.workspace = true

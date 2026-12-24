@@ -1,0 +1,25 @@
+[package]
+name = "graphics-check"
+description = "One file for other computers: says how fast they draw our scenes, and if their drivers work in the sandbox"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "AGPL-3.0-only"
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[features]
+# Set by `dev graphics-check`, which also names the file with the texts.
+licences = []
+
+[dependencies]
+gpu.workspace = true
+renderer.workspace = true
+sandbox.workspace = true
+scenes.workspace = true
+serde_json.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+windows-sys.workspace = true

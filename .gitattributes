@@ -1,0 +1,15 @@
+# Managed by `dev bootstrap`. Source: workspace/templates
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.png binary
+*.ico binary
+*.ttf binary
+*.otf binary
+*.bin binary
+*.jpg binary
+*.zip binary
+*.wasm binary
+*.glb binary
+*.ktx2 binary
+*.ogg binary
+Cargo.lock linguist-generated

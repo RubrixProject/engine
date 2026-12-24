@@ -1,0 +1,21 @@
+[package]
+name = "supervisor"
+description = "Starts games in restricted processes, watches them, and continues them after a failure"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "AGPL-3.0-only"
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+package-format.workspace = true
+blake3.workspace = true
+game-interface.workspace = true
+sandbox.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+test-games.workspace = true

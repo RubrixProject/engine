@@ -1,0 +1,20 @@
+[package]
+name = "window"
+description = "A window with a player in front of it: keys, mouse and gamepads become actions"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "AGPL-3.0-only"
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+game-interface.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+gilrs.workspace = true
+windows = { workspace = true, features = ["Win32_System_Com", "Win32_UI_Shell", "Win32_UI_Shell_Common"] }
+windows-sys = { workspace = true, features = ["Win32_UI_WindowsAndMessaging"] }
+winit.workspace = true

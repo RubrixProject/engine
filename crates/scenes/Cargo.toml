@@ -1,0 +1,25 @@
+[package]
+name = "scenes"
+description = "Scenes made by code, drawing and measuring them, and pictures of the result"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "AGPL-3.0-only"
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+asset-cache.workspace = true
+level-format.workspace = true
+assets.workspace = true
+compress.workspace = true
+glam.workspace = true
+gpu.workspace = true
+png.workspace = true
+renderer.workspace = true
+sandbox.workspace = true
+scenery.workspace = true
+serde_json.workspace = true
+words.workspace = true

@@ -1,0 +1,28 @@
+[package]
+name = "headless"
+description = "The programs behind `dev run` and `dev bench`, and games compiled into them for comparison"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "AGPL-3.0-only"
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+seat.workspace = true
+arena.workspace = true
+bytemuck.workspace = true
+game-interface.workspace = true
+physics.workspace = true
+runtime.workspace = true
+sandbox.workspace = true
+scenery.workspace = true
+sdk.workspace = true
+serde_json.workspace = true
+supervisor.workspace = true
+
+[dev-dependencies]
+playground.workspace = true
+test-games.workspace = true

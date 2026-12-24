@@ -1,0 +1,10 @@
+# Managed from rubrix. Nested Cargo runs in engine tests need this profile too.
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+opt-level = 2
+debug = false
+
+[registry]
+global-min-publish-age = "7 days"

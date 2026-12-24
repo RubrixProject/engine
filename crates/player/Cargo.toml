@@ -1,0 +1,35 @@
+[package]
+name = "player"
+description = "The program inside the sandbox that shows a game to a player: window, input, pictures"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "AGPL-3.0-only"
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+level-format.workspace = true
+bytemuck.workspace = true
+game-host.workspace = true
+game-interface.workspace = true
+glam.workspace = true
+gpu.workspace = true
+renderer.workspace = true
+runtime.workspace = true
+sandbox.workspace = true
+scenes.workspace = true
+seat.workspace = true
+serde_json.workspace = true
+sound.workspace = true
+stage.workspace = true
+supervisor.workspace = true
+window.workspace = true
+
+[dev-dependencies]
+test-games.workspace = true
+
+[build-dependencies]
+product-icon.workspace = true

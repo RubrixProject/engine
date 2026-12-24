@@ -1,0 +1,25 @@
+[package]
+name = "import"
+description = "Turns model and image files into meshes, textures and materials of our own"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "AGPL-3.0-only"
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+assets.workspace = true
+bytemuck.workspace = true
+compress.workspace = true
+glam.workspace = true
+gltf.workspace = true
+meshopt.workspace = true
+png.workspace = true
+serde_json.workspace = true
+zune-jpeg.workspace = true
+
+[dev-dependencies]
+gpu.workspace = true

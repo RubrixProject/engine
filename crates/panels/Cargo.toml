@@ -1,0 +1,17 @@
+[package]
+name = "panels"
+description = "Paints the panels of our own tools: the triangles of egui on our graphics layer"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "AGPL-3.0-only"
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+window.workspace = true
+bytemuck.workspace = true
+egui.workspace = true
+gpu.workspace = true

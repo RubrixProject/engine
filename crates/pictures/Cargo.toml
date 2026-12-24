@@ -1,0 +1,29 @@
+[package]
+name = "pictures"
+description = "Pictures of scenes, games and models from files. Behind `dev render` and the picture tests"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "AGPL-3.0-only"
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+level-format.workspace = true
+assets.workspace = true
+glam.workspace = true
+gpu.workspace = true
+import.workspace = true
+player.workspace = true
+renderer.workspace = true
+scenes.workspace = true
+seat.workspace = true
+serde_json.workspace = true
+supervisor.workspace = true
+
+[dev-dependencies]
+runtime.workspace = true
+stage.workspace = true
+test-games.workspace = true

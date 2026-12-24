@@ -1,0 +1,6 @@
+# Managed by `dev bootstrap`. Source: workspace/workspace.toml
+# The target for game modules is installed by `dev bootstrap --install`, so that plain cargo commands never download anything.
+[toolchain]
+channel = "1.100.0"
+components = ["rustfmt", "clippy"]
+profile = "minimal"

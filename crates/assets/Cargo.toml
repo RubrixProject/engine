@@ -1,0 +1,15 @@
+[package]
+name = "assets"
+description = "Meshes, textures and materials in our own form, checked and ready for the graphics card"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "AGPL-3.0-only"
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+bytemuck.workspace = true
+glam.workspace = true

@@ -1,0 +1,17 @@
+[package]
+name = "sandbox"
+description = "Starts a program that has no access to files, network, other programs and the clipboard"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "AGPL-3.0-only"
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+blake3.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+windows-sys.workspace = true

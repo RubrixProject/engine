@@ -1,0 +1,26 @@
+# Managed by `dev bootstrap`. Source: workspace/templates
+/target/
+.studio-cache/
+*.pk8
+*.p12
+*.pem
+*.key
+*.pfx
+*.rbix
+preview-run/
+/build/
+/tmp/
+*.log
+*.pdb
+*.exe
+*.dll
+.env
+.env.*
+!.env.example
+*.local.toml
+__pycache__/
+.idea/
+.vscode/
+.vs/
+.DS_Store
+Thumbs.db

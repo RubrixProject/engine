@@ -1,0 +1,17 @@
+[package]
+name = "test-games"
+description = "Modules for the tests of the engine: compiled samples of the SDK, and hostile ones"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "AGPL-3.0-only"
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+bytemuck.workspace = true
+game-interface.workspace = true
+serde_json.workspace = true
+wat.workspace = true

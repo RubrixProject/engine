@@ -1,0 +1,20 @@
+[package]
+name = "replication"
+description = "Authoritative table changes, presentation and prediction without a socket"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "AGPL-3.0-only"
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+bytemuck.workspace = true
+game-interface.workspace = true
+glam.workspace = true
+network.workspace = true
+physics.workspace = true
+runtime.workspace = true
+supervisor.workspace = true

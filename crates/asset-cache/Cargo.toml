@@ -1,0 +1,16 @@
+[package]
+name = "asset-cache"
+description = "Checked cooked mesh and texture records for offline tools and players"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "AGPL-3.0-only"
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+assets.workspace = true
+postcard.workspace = true
+serde.workspace = true

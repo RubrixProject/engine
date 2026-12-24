@@ -1,0 +1,23 @@
+[package]
+name = "stage"
+description = "Shows the tables of a game: rows with a place and a look become objects of a scene"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "AGPL-3.0-only"
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+assets.workspace = true
+bytemuck.workspace = true
+game-interface.workspace = true
+glam.workspace = true
+renderer.workspace = true
+runtime.workspace = true
+words.workspace = true
+
+[dev-dependencies]
+gpu.workspace = true

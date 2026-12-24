@@ -1,0 +1,23 @@
+[package]
+name = "server"
+description = "Independent headless room server and client relay"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "AGPL-3.0-only"
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+blake3.workspace = true
+network.workspace = true
+seat.workspace = true
+serde_json.workspace = true
+supervisor.workspace = true
+transport.workspace = true
+
+[[bin]]
+name = "session"
+path = "src/main.rs"

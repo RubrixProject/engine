@@ -1,0 +1,16 @@
+[package]
+name = "seat"
+description = "What a player program and whoever starts it say to each other, and recorded input"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "AGPL-3.0-only"
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+game-interface.workspace = true
+serde_json.workspace = true
+supervisor.workspace = true

@@ -1,0 +1,19 @@
+[package]
+name = "compress"
+description = "Compresses images into textures that graphics cards read directly. For tools and for scenes made by code"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "AGPL-3.0-only"
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+assets.workspace = true
+intel_tex_2.workspace = true
+
+[dev-dependencies]
+bytemuck.workspace = true
+gpu.workspace = true

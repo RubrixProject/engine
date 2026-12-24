@@ -1,0 +1,21 @@
+[package]
+name = "native-player"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "AGPL-3.0-only"
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+game-host.workspace = true
+headless.workspace = true
+level-format.workspace = true
+player.workspace = true
+sdk.workspace = true
+seat.workspace = true
+supervisor.workspace = true
+window.workspace = true
+serde_json.workspace = true
